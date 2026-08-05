@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# lokale Werkzeug-Einstellungen (nur auf diesem Rechner gueltig)
+.claude/settings.local.json
+
+# Referenzmaterial, nicht Teil der Website:
+# Screenshot einer fremden Website (annaparellada.com), diente nur als
+# Design-Vorlage. Gehoert nicht in ein oeffentliches Repository.
+screencapture-annaparellada-*.png
